@@ -1,0 +1,1 @@
+Catprit TikTok slideshow variants scheduled 5-10 Dec 2026 (local source: /workspace/catprit-slideshow-variants). Six slides per variant, 1080x1920 JPG, for Buffer photo carousels. Not for other channels.
